@@ -1,0 +1,11 @@
+{
+    "CC6.1": {
+      "description": "Logical access security",
+      "keywords": ["MFA", "multi-factor", "authentication", "access control"]
+    },
+    "CC7.2": {
+      "description": "System monitoring",
+      "keywords": ["logging", "monitoring", "SIEM", "alerts"]
+    }
+  }
+  
